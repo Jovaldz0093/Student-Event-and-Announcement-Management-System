@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Announcements</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Announcements</h1>
+        <p>Latest School Announcements</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="students.html">Students</a>
+        <a href="registrations.html">Registrations</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    
+<main>
+    <h2>Add New Announcement</h2>
+
+    <form id="announcementForm">
+        <label>Announcement Title:</label><br>
+        <input type="text" id="announcementTitle" required><br><br>
+
+        <label>Content:</label><br>
+        <textarea id="announcementContent" required></textarea><br><br>
+
+        <label>Announcement Date:</label><br>
+        <input type="date" id="announcementDate" required><br><br>
+
+        <label>Related Event ID (Optional):</label><br>
+        <input type="number" id="eventId"><br><br>
+
+        <button type="submit">Add Announcement</button>
+    </form>
+
+    <h2>Announcement List</h2>
+
+
+<table id="announcementTable">
+    <tr>
+        <th>Title</th>
+        <th>Content</th>
+        <th>Date</th>
+        <th>Event ID</th>
+    </tr>
+</table>
+
+
+    <div class="card">
+        <h3>Sample School Announcement</h3>
+        <p>Welcome to the Student Event and Announcement System.</p>
+        <small>November 25, 2026</small>
+    </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

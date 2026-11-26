@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Event Registrations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Registrations</h1>
+        <p>Register Students for School Events</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="students.html">Students</a>
+        <a href="registrations.html">Registrations</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <main>
+        <h2>Register for an Event</h2>
+
+        <form id="registrationForm">
+            <label>Student ID:</label><br>
+            <input type="number" id="studentId" required><br><br>
+
+            <label>Event ID:</label><br>
+            <input type="number" id="eventId" required><br><br>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <h2>Registration List</h2>
+
+        <table id="registrationTable">
+            <tr>
+                <th>Registration ID</th>
+                <th>Student ID</th>
+                <th>Event ID</th>
+                <th>Registration Date</th>
+                <th>Status</th>
+            </tr>
+        </table>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

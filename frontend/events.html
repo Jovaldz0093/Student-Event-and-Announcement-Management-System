@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Events</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Student Events</h1>
+        <p>View available school events</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="students.html">Students</a>
+        <a href="registrations.html">Registrations</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    
+<main>
+    <h2>Add New Event</h2>
+
+    <form id="eventForm">
+        <label>Event Title:</label><br>
+        <input type="text" id="eventTitle" required><br><br>
+
+        <label>Description:</label><br>
+        <textarea id="description" required></textarea><br><br>
+
+        <label>Event Date:</label><br>
+        <input type="date" id="eventDate" required><br><br>
+
+        <label>Event Time:</label><br>
+        <input type="time" id="eventTime" required><br><br>
+
+        <label>Location:</label><br>
+        <input type="text" id="location" required><br><br>
+
+        <label>Organizer:</label><br>
+        <input type="text" id="organizer" required><br><br>
+
+        <button type="submit">Add Event</button>
+    </form>
+
+    <h2>Event List</h2>
+
+    <table id="eventTable">
+        <tr>
+            <th>Event Title</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Location</th>
+            <th>Organizer</th>
+        </tr>
+    </table>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

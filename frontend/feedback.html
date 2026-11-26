@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Event Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Event Feedback</h1>
+        <p>Share Your Event Experience</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="events.html">Events</a>
+        <a href="announcements.html">Announcements</a>
+        <a href="students.html">Students</a>
+        <a href="registrations.html">Registrations</a>
+        <a href="feedback.html">Feedback</a>
+    </nav>
+
+    <main>
+        <h2>Submit Feedback</h2>
+
+        <form id="feedbackForm">
+            <label>Student ID:</label><br>
+            <input type="number" id="studentId" required><br><br>
+
+            <label>Event ID:</label><br>
+            <input type="number" id="eventId" required><br><br>
+
+            <label>Rating (1–5):</label><br>
+            <input type="number" id="rating" min="1" max="5" required><br><br>
+
+            <label>Comments:</label><br>
+            <textarea id="comments" required></textarea><br><br>
+
+            <button type="submit">Submit Feedback</button>
+        </form>
+
+        <h2>Feedback List</h2>
+
+        
+        <table id="feedbackTable">
+            <tr>
+                <th>Feedback ID</th>
+                <th>Student ID</th>
+                <th>Event ID</th>
+                <th>Rating</th>
+                <th>Comments</th>
+                <th>Date</th>
+            </tr>
+        </table>
+
+    </main>
+<script src="script.js"></script>
+</body>
+</html>
